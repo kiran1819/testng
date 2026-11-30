@@ -19,4 +19,9 @@ public class CarLoan {
 	public static void apiLogin() {
 		System.out.println("CarLoan - API login");
 	}
+	
+	@Test
+	public static void swaggerApiLogin() {
+		System.out.println("CarLoan - Swagger API login");
+	}
 }
