@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+<parameter name="loanNo" value="56789"></parameter>
+<parameter name="key" value="kiran"></parameter>
+<parameter name="value" value="1991"></parameter>
+  <test thread-count="5" name="Regression">
+    <classes>
+      <class name="testsparameterising.CarLoan"/>
+      <class name="testsparameterising.PersonalLoan"/>
+      <class name="testsparameterising.HomeLoan"/>
+      <class name="testsparameterising.RegExpression"/>
+    </classes>
+  </test> <!-- Test -->
+  
+</suite> <!-- Suite -->
